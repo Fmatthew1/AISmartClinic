@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11153b">
+  <title>Smart AI — Smart Clinic Management</title>
+  <meta name="description" content="AI-powered clinic management for patients, doctors and administrators.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <div id="publicView" class="public-view">
+      <header class="topbar" id="topbar">
+        <a class="brand" href="#" aria-label="Claris AI home" data-public="home">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" /></svg></span>
+          <span>Smart<span>Clinic</span></span>
+        </a>
+        <nav class="public-nav" id="publicNav">
+          <a href="#about" class="active">About</a>
+          <a href="#services">Services</a>
+          <a href="#departments">Departments</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="public-actions">
+          <button class="btn btn-ghost" data-auth="login">Sign in</button>
+          <button class="btn btn-primary" data-auth="register">Create account</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-glow hero-glow-one"></div>
+          <div class="hero-glow hero-glow-two"></div>
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> Healthcare, intelligently connected</div>
+            <h1>Care that moves<br><em>at the speed of life.</em></h1>
+            <p>Appointments, queues, clinical records and AI-powered guidance — unified in one beautifully simple experience.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-large" data-auth="register">Get started <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn-glass btn-large" id="exploreServices">Explore services</button>
+            </div>
+            <div class="trust-row">
+              <div class="avatar-stack">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="">
+              </div>
+              <div><div class="stars">★★★★★</div><span><strong>4.9</strong> patient satisfaction</span></div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="image-orbit orbit-one"></div>
+            <div class="image-orbit orbit-two"></div>
+            <div class="doctor-image">
+              <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=900&q=90" alt="Doctor using a digital tablet">
+            </div>
+            <div class="floating-card appointment-card">
+              <div class="icon-box cyan"><svg viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg></div>
+              <div><span>Next appointment</span><strong>Dr. Ada Rivers</strong><small>Today, 10:30 AM</small></div>
+              <div class="status-dot"></div>
+            </div>
+            <div class="floating-card queue-card">
+              <div class="queue-ring"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="17"/><circle class="progress" cx="21" cy="21" r="17"/></svg><strong>03</strong></div>
+              <div><span>Queue position</span><strong>~12 min</strong><small>Estimated wait</small></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-strip">
+          <div><strong>24/7</strong><span>Care access</span></div>
+          <div><strong>32+</strong><span>Specialists</span></div>
+          <div><strong>15k</strong><span>Patients served</span></div>
+          <div><strong>98%</strong><span>On-time visits</span></div>
+        </section>
+
+        <section class="about-section" id="about">
+          <div class="section-heading">
+            <div class="eyebrow dark"><span></span> Built around you</div>
+            <h2>One seamless clinic experience</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-icon purple"><svg viewBox="0 0 24 24"><path d="M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 012 2v13a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M8 13h3v3H8z"/></svg></div>
+              <h3>Smart booking</h3>
+              <p>Find the right specialist and the right time, with intelligent scheduling recommendations.</p>
+              <a href="#" data-auth="register">Book a visit <span>→</span></a>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon blue"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M12 6v6l4 2"/></svg></div>
+              <h3>Live queue</h3>
+              <p>Track your position and estimated waiting time from anywhere, with real-time updates.</p>
+              <a href="#" data-auth="login">View queue <span>→</span></a>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon cyan"><svg viewBox="0 0 24 24"><path d="M9 3h6l1 3h4v16H4V6h4l1-3z"/><path d="M8 14h8M12 10v8"/></svg></div>
+              <h3>Medical records</h3>
+              <p>Your consultation notes, prescriptions and treatment plans, securely available when needed.</p>
+              <a href="#" data-auth="login">Explore records <span>→</span></a>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon indigo"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 4.9L20 9l-4 3.9.9 5.5L12 16l-4.9 2.4.9-5.5L4 9l5.6-1.1L12 3z"/><path d="M12 8v5M12 16v.1"/></svg></div>
+              <h3>AI health guide</h3>
+              <p>Get approved clinic information and preliminary symptom guidance with clear source citations.</p>
+              <a href="#" data-auth="login">Try assistant <span>→</span></a>
+            </article>
+          </div>
+        </section>
+
+        <section class="services-section" id="services">
+          <div class="services-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Medical consultation">
+            <div class="care-badge"><span>24/7</span><small>Connected care</small></div>
+          </div>
+          <div class="services-copy">
+            <div class="eyebrow dark"><span></span> Better connected care</div>
+            <h2>Everything your health journey needs.</h2>
+            <p>Designed for patients and clinical teams alike, Claris AI brings clarity to every step of care.</p>
+            <div class="check-list">
+              <div><span>✓</span><p><strong>Secure by design</strong><small>Role-based access and protected health records</small></p></div>
+              <div><span>✓</span><p><strong>Real-time coordination</strong><small>Live queues, schedules and appointment updates</small></p></div>
+              <div><span>✓</span><p><strong>Clinical intelligence</strong><small>Responsible AI support grounded in approved sources</small></p></div>
+            </div>
+            <button class="btn btn-secondary" data-auth="register">Start your journey <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </section>
+
+        <section class="departments-section" id="departments">
+          <div class="section-heading centered">
+            <div class="eyebrow dark"><span></span> Areas of care</div>
+            <h2>Specialists for every need</h2>
+          </div>
+          <div class="department-grid">
+            <button class="department-card" data-department="Cardiology"><span class="dept-icon">♥</span><strong>Cardiology</strong><small>12 specialists</small></button>
+            <button class="department-card" data-department="Neurology"><span class="dept-icon">◉</span><strong>Neurology</strong><small>8 specialists</small></button>
+            <button class="department-card" data-department="Pediatrics"><span class="dept-icon">✦</span><strong>Pediatrics</strong><small>10 specialists</small></button>
+            <button class="department-card" data-department="Dermatology"><span class="dept-icon">◌</span><strong>Dermatology</strong><small>6 specialists</small></button>
+            <button class="department-card" data-department="General Medicine"><span class="dept-icon">＋</span><strong>General Medicine</strong><small>16 specialists</small></button>
+          </div>
+        </section>
+
+        <section class="cta-section" id="contact">
+          <div>
+            <div class="eyebrow"><span></span> Your care, simplified</div>
+            <h2>Ready for a smarter<br>clinic experience?</h2>
+          </div>
+          <button class="btn btn-white btn-large" data-auth="register">Create your account <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </section>
+      </main>
+
+      <footer>
+        <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span><span>Smart<span>Clinic</span></span></a>
+        <p>© 2026 Smart AI Clinic. Responsible care, connected.</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></div>
+      </footer>
+    </div>
+
+    <div id="authView" class="auth-view hidden">
+      <div class="auth-art">
+        <a class="brand auth-brand" href="#" data-public="home"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span><span>Smart<span>Clinic</span></span></a>
+        <img src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?auto=format&fit=crop&w=1100&q=90" alt="Clinician in a modern clinic">
+        <div class="auth-art-overlay">
+          <div class="eyebrow"><span></span> Welcome to better care</div>
+          <h2>Health in focus.<br>People at heart.</h2>
+        </div>
+      </div>
+      <div class="auth-panel">
+        <button class="auth-close" data-public="home" aria-label="Close">×</button>
+        <div class="auth-form-wrap">
+          <div class="auth-heading">
+            <h2 id="authTitle">Welcome back</h2>
+            <p id="authSubtitle">Sign in to continue to your clinic</p>
+          </div>
+          <div class="role-picker" id="rolePicker">
+            <button class="active" data-role="patient"><span>☺</span>Patient</button>
+            <button data-role="doctor"><span>✚</span>Doctor</button>
+            <button data-role="admin"><span>⚙</span>Admin</button>
+          </div>
+          <form id="authForm">
+            <div class="form-field register-only">
+              <label>Full name</label>
+              <input type="text" name="name" placeholder="Enter your full name">
+            </div>
+            <div class="form-field">
+              <label>Email address</label>
+              <input type="email" name="email" placeholder="name@example.com" required>
+            </div>
+            <div class="form-field">
+              <label>Password</label>
+              <div class="password-input">
+                <input type="password" name="password" placeholder="Enter your password" required minlength="6">
+                <button type="button" id="togglePassword" aria-label="Show password">◎</button>
+              </div>
+            </div>
+            <div class="form-options login-only">
+              <label class="check-label"><input type="checkbox"> <span></span>Remember me</label>
+              <a href="#">Forgot password?</a>
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit" id="authSubmit">Sign in <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <p class="auth-switch"><span id="authSwitchText">New to Claris AI?</span> <button id="authSwitch">Create account</button></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="dashboardView" class="dashboard-view hidden">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand dashboard-brand" href="#" data-dashboard="overview"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span><span>Claris<span>AI</span></span></a>
+        <nav id="sideNav"></nav>
+        <div class="sidebar-footer">
+          <button data-dashboard="settings"><svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7z"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.6v.2h-2.6V20a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1L7.6 17l.1-.1a1.7 1.7 0 00.3-1.9A1.7 1.7 0 006.4 14h-.2v-2.6h.2a1.7 1.7 0 001.6-1 1.7 1.7 0 00-.3-1.9L7.6 8l1.8-1.8.1.1a1.7 1.7 0 001.9.3 1.7 1.7 0 001-1.6v-.2H15V5a1.7 1.7 0 001 1.6 1.7 1.7 0 001.9-.3l.1-.1L19.8 8l-.1.1a1.7 1.7 0 00-.3 1.9 1.7 1.7 0 001.6 1h.2V14H21a1.7 1.7 0 00-1.6 1z"/></svg><span>Settings</span></button>
+          <button id="logoutBtn"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M14 3h5a2 2 0 012 2v14a2 2 0 01-2 2h-5"/></svg><span>Log out</span></button>
+        </div>
+      </aside>
+
+      <div class="dashboard-shell">
+        <header class="dashboard-header">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+          <div class="header-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="globalSearch" type="search" placeholder="Search patients, doctors, appointments..."></div>
+          <div class="header-actions">
+            <button class="notification-btn" id="notificationBtn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 10-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span></span></button>
+            <button class="profile-menu" id="profileMenu">
+              <img id="profileAvatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="">
+              <span><strong id="profileName">Olivia Martin</strong><small id="profileRole">Patient</small></span>
+              <svg viewBox="0 0 24 24"><path d="M8 10l4 4 4-4"/></svg>
+            </button>
+          </div>
+        </header>
+        <main class="dashboard-main" id="dashboardMain"></main>
+      </div>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop">
+      <div class="modal" id="appModal"></div>
+    </div>
+    <div class="toast-region" id="toastRegion"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
